@@ -1,0 +1,10 @@
+order_id,date,customer,product,quantity,unit_price,region
+1001,12/01/2026,Acme Traders,Widget A,3,₹250,North
+1002,2026-01-15,Blue Stores,widget a,2,250,South
+1002,2026-01-15,Blue Stores,widget a,2,250,South
+1003,03-02-2026,Corner Shop,Widget B,,300,East
+1004,2026/02/20,Acme Traders, Gadget X ,1,"₹1,200.",North
+1005,28/02/2026,Corner Shop,Widget A,5,250,
+1006,not-a-date,Blue Stores,Widget B,4,300,West
+1007,2026-03-05,Delta Mart,Gadget X,2,1200,South
+1008,15/03/2026,Acme Traders,Widget B,1,300,North
